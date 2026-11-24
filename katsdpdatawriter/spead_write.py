@@ -174,7 +174,7 @@ class Array:
 
     @property
     def substreams(self):
-        return int(np.product([len(c) for c in self.in_chunks]))
+        return int(np.prod([len(c) for c in self.in_chunks]))
 
     @property
     def shape(self):
@@ -184,7 +184,7 @@ class Array:
     @property
     def nbytes(self):
         """Number of bytes in a single input dump"""
-        return int(np.product(self.shape)) * self.dtype.itemsize
+        return int(np.prod(self.shape)) * self.dtype.itemsize
 
 
 def make_array(name, in_chunks: Tuple[Tuple[int, ...], ...],
