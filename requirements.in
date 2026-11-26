@@ -1,0 +1,12 @@
+
+aiokatcp
+attrs
+bokeh
+hiredis              # Speeds up katsdptelstate
+numpy
+spead2
+
+katdal[s3credentials] @ git+https://github.com/ska-sa/katdal
+katpoint @ git+https://github.com/ska-sa/katpoint
+katsdpservices[argparse,aiomonitor] @ git+https://github.com/ska-sa/katsdpservices
+katsdptelstate @ git+https://github.com/ska-sa/katsdptelstate
